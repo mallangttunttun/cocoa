@@ -1,5 +1,5 @@
 // 오프라인 저장 담당. 게임을 고치면 아래 버전 이름만 바꾸면 새 파일로 다시 저장됨.
-const CACHE = 'cocoa-mallow-v38';
+const CACHE = 'cocoa-mallow-v40';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', (e) => {
